@@ -1,0 +1,6 @@
+Let's walk through exactly the steps how to use Streamlit 
+
+Step1:
+You have to run:
+> uvicorn main:app --reload( in backend)
+> streamlit run app.py (in frontend)
